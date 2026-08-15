@@ -6,7 +6,14 @@ It is intentionally not described as a complete index of every giveaway. Search 
 
 ## Quick start
 
-After building or receiving the release folder:
+After downloading or cloning this repository on Windows 10/11:
+
+1. Open `release-v1.2\GiveawayFinder\`.
+2. Double-click `GiveawayFinder.exe`.
+3. Leave **Deep search** off for a normal run and click **START SEARCH**.
+4. Use **OPEN EXCEL** when the run finishes.
+
+After building the executable locally, use the equivalent folder under `dist`:
 
 1. Open `dist\GiveawayFinder\`.
 2. Double-click `GiveawayFinder.exe`.

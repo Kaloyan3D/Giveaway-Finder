@@ -1,0 +1,7 @@
+{
+  "sources": [
+    {"name": "Спечели.бг", "url": "https://specheli.bg/", "enabled": true, "type": "page"},
+    {"name": "Promocii.bg", "url": "https://promocii.bg/", "enabled": true, "type": "page"}
+  ]
+}
+
