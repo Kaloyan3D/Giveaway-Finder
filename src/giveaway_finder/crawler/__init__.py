@@ -1,0 +1,2 @@
+"""Ethical bounded web fetching."""
+

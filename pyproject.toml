@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bulgarian-giveaway-finder"
+version = "1.2.0"
+description = "Deterministic public-web giveaway discovery for Bulgaria"
+requires-python = ">=3.11"
+dependencies = [
+  "beautifulsoup4>=4.12,<5",
+  "httpx[brotli]>=0.27,<1",
+  "openpyxl>=3.1,<4",
+  "rapidfuzz>=3.9,<4",
+  "tzdata>=2025.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pyinstaller>=6.11,<7"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider -p no:asyncio --basetemp=C:/Giveaway_Scraper/.test_tmp"

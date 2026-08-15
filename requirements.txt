@@ -1,0 +1,7 @@
+beautifulsoup4>=4.12,<5
+httpx[brotli]>=0.27,<1
+openpyxl>=3.1,<4
+rapidfuzz>=3.9,<4
+tzdata>=2025.2
+pytest>=8,<10
+pyinstaller>=6.11,<7

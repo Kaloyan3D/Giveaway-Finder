@@ -1,0 +1,23 @@
+{
+  "max_search_results_per_query": 20,
+  "max_pages_per_run": 500,
+  "max_pages_per_domain": 30,
+  "max_crawl_depth": 1,
+  "max_concurrency": 8,
+  "per_domain_concurrency": 2,
+  "request_timeout_seconds": 15,
+  "request_delay_ms": 300,
+  "max_response_bytes": 3000000,
+  "cache_ttl_hours": 24,
+  "likely_threshold": 55,
+  "possible_threshold": 28,
+  "search_providers": ["duckduckgo", "bing"],
+  "trusted_giveaway_domains": [
+    "spechelinagradi.com",
+    "igraiteispechelete.com",
+    "vsichkiigri.bg"
+  ],
+  "known_customer_domains": [
+    "vsichkiigri.bg"
+  ]
+}

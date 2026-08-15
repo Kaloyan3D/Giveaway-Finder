@@ -1,0 +1,2 @@
+"""Deterministic giveaway analysis."""
+
